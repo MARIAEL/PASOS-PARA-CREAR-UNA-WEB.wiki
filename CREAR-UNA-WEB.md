@@ -5,8 +5,8 @@
        * Package Ctrl  
        * Emmet  
 
-**3.- Yeoman** [Más info](https://github.com/MARIAEL/EC2/blob/master/Yeoman.md) 
-       * yo (utiliza generadores como angular, que es un framework creado por Google para usar javascript)  
+**3.- Yeoman** [Más info](https://github.com/MARIAEL/EC2/blob/master/Yeoman.md)   
+       * yo (utiliza generadores como angular, que es un framework creado por Google para usar javascript)    
        * bower (sirve para instalar paquetes)  
        * grunt 
 
