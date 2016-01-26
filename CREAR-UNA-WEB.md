@@ -22,5 +22,6 @@ C:\bitnami\meanstrack-3.2.1-0\apps\nuevacarpeta
 
 3.- Vamos al terminal Bitnami y nos situamos en la nueva carpeta (cd apps / cd nuevacarpeta)  
 y escribimos  
-
+```bash
 yo angular
+```
