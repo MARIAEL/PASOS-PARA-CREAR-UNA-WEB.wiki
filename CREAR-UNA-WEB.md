@@ -11,3 +11,16 @@
        * grunt (arranca el servidor y automáticamente sube los cambios)  
 
 **4.- Github desktop**   [Más info](https://github.com/MARIAEL/GITHUB-DESKTOP)  
+
+
+#PROCEDIMIENTO  
+
+1.- Creamos la carpeta para el nuevo proyecto web en el entorno gráfico  
+C:\bitnami\meanstrack-3.2.1-0\apps\nuevacarpeta  
+
+2.- Arrastramos la nueva carpeta a Github Desktop.  
+
+3.- Vamos al terminal Bitnami y nos situamos en la nueva carpeta (cd apps / cd nuevacarpeta)  
+y escribimos  
+
+yo angular
