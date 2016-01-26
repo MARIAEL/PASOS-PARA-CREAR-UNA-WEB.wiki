@@ -8,6 +8,6 @@
 **3.- Yeoman**   [Más info](https://github.com/MARIAEL/EC2/blob/master/Yeoman.md)   
        * yo (utiliza generadores como angular, que es un framework creado por Google para usar javascript)    
        * bower (sirve para instalar paquetes)  
-       * grunt 
+       * grunt (arranca el servidor y automáticamente sube los cambios)  
 
 **4.- Github desktop**   [Más info](https://github.com/MARIAEL/GITHUB-DESKTOP)  
