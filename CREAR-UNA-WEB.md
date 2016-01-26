@@ -24,4 +24,12 @@ C:\bitnami\meanstrack-3.2.1-0\apps\nuevacarpeta
 y escribimos  
 ```bash
 yo angular
-```
+```  
+De este modo nos crea la estructura que necesitamos para la nueva web.  
+
+[MÁS INFO ](https://github.com/MARIAEL/YEOMAN#pasos-para-hacer-una-nueva-web)  
+
+4.- Creamos las páginas necesarias, para ello paramos el servidor (Ctr + d) y ponemos   
+```bash
+yo angular:route contacto
+``` 
