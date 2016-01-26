@@ -31,5 +31,5 @@ De este modo nos crea la estructura que necesitamos para la nueva web.
 
 4.- Creamos las páginas necesarias, para ello paramos el servidor (Ctr + d) y ponemos   
 ```bash
-yo angular:route contacto
+yo angular:route nuevapagina
 ``` 
